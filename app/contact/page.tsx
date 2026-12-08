@@ -72,7 +72,7 @@ export default function Page() {
             <div className="home-actions">
               <a
                 className="btn primary"
-                href="/assets/academic-cv.pdf"
+                href="/assets/CV_academics_Md_Ahied_Mahi_Chowdhury.pdf"
                 target="_blank"
                 rel="noopener"
               >

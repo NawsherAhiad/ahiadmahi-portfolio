@@ -18,7 +18,24 @@ export default function Page() {
       <div className="page-body experience-page">
         <div className="timeline">
           <article className="role">
-            <div className="role-date">Dec 2025 – Apr 2026</div>
+            <div className="role-date">May 2026 – Present</div>
+            <div>
+              <div className="kicker">F7 Logic</div>
+              <h3>Independent Software Development</h3>
+              <ul>
+                <li>
+                  Developing client-oriented software solutions, including web
+                  applications, payment gateway integrations and database
+                  systems.
+                </li>
+                <li>
+                  Designing, implementing and deploying full-stack applications.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article className="role">
+            <div className="role-date">Dec 2025 – Mar 2026</div>
             <div>
               <div className="kicker">TechnoNext Software Ltd.</div>
               <h3>Junior Data Analyst</h3>
@@ -46,7 +63,7 @@ export default function Page() {
             <div className="role-date">2024 – 2025</div>
             <div>
               <div className="kicker">Data Crafters LLC</div>
-              <h3>Data Analytics</h3>
+              <h3>Data Analyst Intern</h3>
               <ul>
                 <li>
                   Cleaned, transformed, and modeled data using SQL, Python and
