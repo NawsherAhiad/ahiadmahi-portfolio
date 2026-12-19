@@ -5,7 +5,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { groups } from "@/components/navigation";
 
-export default function SiteShell({ children }: { children: ReactNode }) {
+export default function SiteShell({
+  children,
+  site,
+}: {
+  children: ReactNode;
+  site: Record<string, string>;
+}) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
@@ -20,6 +26,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+  if (pathname === "/admin") return <>{children}</>;
   function switchTheme() {
     const next = document.documentElement.dataset.theme !== "dark";
     document.documentElement.dataset.theme = next ? "dark" : "light";
@@ -36,14 +43,14 @@ export default function SiteShell({ children }: { children: ReactNode }) {
       <header className="topbar">
         <Link className="top-name" href="/">
           <span>
-            Md. Ahied Mahi Chowdhury
-            <small>Computer Science · Research &amp; Engineering</small>
+            {site.Name}
+            <small>{site.Subtitle}</small>
           </span>
         </Link>
         <div className="top-controls">
           <a
             className="top-cv"
-            href="/assets/CV_academics_Md_Ahied_Mahi_Chowdhury.pdf"
+            href={site["Academic CV"]}
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -115,7 +122,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           <nav aria-label="Portfolio navigation">
             {groups.map((group) => (
               <div className="nav-group" key={group.label}>
-                <div className="nav-label">{group.label}</div>
+                <div className="nav-label">{site[group.label]}</div>
                 {group.items.map((item) => {
                   const current = pathname === item.href;
                   return (
@@ -126,7 +133,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
                       aria-current={current ? "page" : undefined}
                       onClick={() => setOpen(false)}
                     >
-                      <span>{item.label}</span>
+                      <span>{site[item.href]}</span>
                     </Link>
                   );
                 })}
@@ -134,25 +141,13 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             ))}
           </nav>
           <div className="sidebar-links">
-            <a
-              href="https://orcid.org/0009-0008-1826-924X"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={site.ORCID} target="_blank" rel="noopener noreferrer">
               ORCID
             </a>
-            <a
-              href="https://github.com/NawsherAhiad"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={site.GitHub} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
-            <a
-              href="https://www.linkedin.com/in/muhammed-ahiad/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={site.LinkedIn} target="_blank" rel="noopener noreferrer">
               LinkedIn
             </a>
           </div>
@@ -160,8 +155,8 @@ export default function SiteShell({ children }: { children: ReactNode }) {
         <main id="main" className="content min-w-0">
           {children}
           <footer className="footer">
-            <span>© 2026 Md. Ahied Mahi Chowdhury</span>
-            <Link href="/contact">Contact &amp; CV</Link>
+            <span>{site.Footer}</span>
+            <Link href="/contact">{site["/contact"]}</Link>
           </footer>
         </main>
       </div>

@@ -1,9 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { filters, projects } from "./project-data";
+import { filters } from "./project-data";
 
-export default function ProjectGallery() {
+export default function ProjectGallery({
+  projects = [],
+}: {
+  projects?: Record<string, string>[];
+}) {
   const [filter, setFilter] =
     useState<(typeof filters)[number]["value"]>("all");
   return (
@@ -24,8 +28,15 @@ export default function ProjectGallery() {
       <div className="project-grid" key={filter}>
         {projects
           .filter((project) => filter === "all" || project.category === filter)
-          .map((project) => (
-            <article key={project.title} className="project">
+          .map((project, index) => (
+            <article key={index} className="project">
+              {project.photo && (
+                <img
+                  src={project.photo}
+                  alt={project.title}
+                  style={{ width: "100%" }}
+                />
+              )}
               <div className="project-top">
                 <span className="project-mark">{project.mark}</span>
                 <span className="kicker">{project.kicker}</span>
