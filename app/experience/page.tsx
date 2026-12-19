@@ -18,18 +18,18 @@ export default function Page() {
       <div className="page-body experience-page">
         <div className="timeline">
           <article className="role">
-            <div className="role-date">May 2026 – Present</div>
+            <div className="role-date">Jun 2026 – Present</div>
             <div>
               <div className="kicker">F7 Logic</div>
-              <h3>Independent Software Development</h3>
+              <h3>Software Developer (Self-employed)</h3>
               <ul>
                 <li>
-                  Developing client-oriented software solutions, including web
-                  applications, payment gateway integrations and database
-                  systems.
+                  Built a donation platform with an integrated payment gateway
+                  and a website for a construction company.
                 </li>
                 <li>
-                  Designing, implementing and deploying full-stack applications.
+                  Built REST APIs with FastAPI, designed relational databases
+                  in PostgreSQL and developed web applications with Next.js.
                 </li>
               </ul>
             </div>
@@ -38,11 +38,11 @@ export default function Page() {
             <div className="role-date">Dec 2025 – Mar 2026</div>
             <div>
               <div className="kicker">TechnoNext Software Ltd.</div>
-              <h3>Junior Data Analyst</h3>
+              <h3>Data Analyst Intern</h3>
               <ul>
                 <li>
                   Developed analytics and reporting for e-commerce and
-                  ride-sharing, including Power BI, Metabase, BIRT and Excel
+                  ride-sharing, including Power BI, Metabase, Java BIRT and Excel
                   dashboards.
                 </li>
                 <li>
@@ -60,7 +60,7 @@ export default function Page() {
             </div>
           </article>
           <article className="role">
-            <div className="role-date">2024 – 2025</div>
+            <div className="role-date">Nov 2024 – Feb 2025</div>
             <div>
               <div className="kicker">Data Crafters LLC</div>
               <h3>Data Analyst Intern</h3>
@@ -71,7 +71,7 @@ export default function Page() {
                 </li>
                 <li>
                   Designed interactive Power BI reports with DAX and Power Query
-                  to support business decision-making.
+                  and checked the data for accuracy and consistency.
                 </li>
               </ul>
               <div className="tags">
@@ -82,7 +82,7 @@ export default function Page() {
             </div>
           </article>
           <article className="role">
-            <div className="role-date">2023 – 2024</div>
+            <div className="role-date">Aug 2023 – Feb 2024</div>
             <div>
               <div className="kicker">SSL Wireless · Service Assurance</div>
               <h3>Associate Operational and Software Engineer</h3>
@@ -97,8 +97,8 @@ export default function Page() {
                   operations.
                 </li>
                 <li>
-                  Built reporting and optimized Oracle and MySQL database
-                  queries.
+                  Reduced data retrieval time from 10–12 minutes to 3–4 seconds
+                  by optimizing SQL queries and indexes in Oracle and MySQL.
                 </li>
               </ul>
               <div className="tags">
@@ -110,7 +110,7 @@ export default function Page() {
             </div>
           </article>
           <article className="role">
-            <div className="role-date">May – Jul 2023</div>
+            <div className="role-date">May 2023 – Jul 2023</div>
             <div>
               <div className="kicker">ADN DigiNet</div>
               <h3>Trainee Software Engineer · Artificial Intelligence</h3>

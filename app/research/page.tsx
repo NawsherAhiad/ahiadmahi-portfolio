@@ -25,18 +25,21 @@ export default function Page() {
                 Algorithm for Density-Based Data Clustering
               </h3>
               <p className="authors">
-                Co-authored with Mashuk Khan, Noureen Alam Meem, and Mozammel H.
-                A. Khan.
+                Mashuk Khan, <strong>Md. Ahied Mahi Chowdhury</strong>, Noureen
+                Meem, Mozammel Khan.
               </p>
               <p className="paper-meta">
                 IEEE 4th International Conference on Electrical, Computer &amp;
-                Telecommunication Engineering · pp. 52–55 · Scopus indexed
+                Telecommunication Engineering · Rajshahi, Bangladesh · pp. 52–55 · Scopus indexed
               </p>
               <p>
-                Investigates internal cluster validation with the S_Dbw index to
-                estimate neighborhood distance without ground-truth cluster
-                labels. Evaluated on four UCI datasets using a tree-based hybrid
-                genetic algorithm.
+                For my undergraduate thesis, I implemented a method in C to
+                select the neighborhood distance ε for a tree-based hybrid
+                genetic algorithm. An improved S_Dbw index compared candidate
+                partitions using within-cluster scatter and density between
+                clusters. I used class labels only for evaluation on Seeds,
+                Wine, Parkinson’s and Iris. On Iris, overlap between versicolor
+                and virginica made the two species difficult to distinguish.
               </p>
               <div className="tags">
                 <span>Clustering</span>
@@ -114,8 +117,9 @@ export default function Page() {
             <div>
               <b>Learning &amp; optimization</b>
               <p>
-                Unsupervised learning, density-based clustering, evolutionary
-                optimization and data mining.
+                Data mining, representation learning, unsupervised learning,
+                density-based clustering and cluster validation. I study how
+                evolutionary algorithms can evaluate candidate clusterings efficiently.
               </p>
             </div>
             <div>
@@ -126,10 +130,10 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <b>Intelligent systems</b>
+              <b>Databases &amp; intelligent systems</b>
               <p>
-                AI-driven software engineering, applied deep learning and
-                data-intensive systems.
+                Query optimization, in-database computation, machine learning
+                for databases, AI-driven software engineering and applied deep learning.
               </p>
             </div>
           </div>

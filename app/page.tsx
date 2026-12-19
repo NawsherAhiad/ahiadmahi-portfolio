@@ -27,8 +27,7 @@ export default function Page() {
           </p>
           <p>
             I am particularly interested in unsupervised learning, evolutionary
-            optimization, retrieval-augmented generation, and intelligent
-            algorithms. I am seeking graduate research opportunities in these
+            optimization, database systems and retrieval-augmented generation. I am seeking graduate research opportunities in these
             areas.
           </p>
           <div className="home-actions">
@@ -60,7 +59,7 @@ export default function Page() {
               <dd>
                 B.Sc. in Computer Science &amp; Engineering
                 <br />
-                <span>East West University, 2018–2022</span>
+                <span>East West University, Jan 2018 – Sep 2022</span>
               </dd>
             </div>
             <div>
@@ -174,6 +173,7 @@ export default function Page() {
           <span>Unsupervised learning</span>
           <span>Density-based clustering</span>
           <span>Evolutionary optimization</span>
+          <span>Database systems</span>
           <span>Large language models</span>
           <span>Retrieval-augmented generation</span>
           <span>Intelligent systems</span>
@@ -198,7 +198,7 @@ export default function Page() {
           </Link>
           <Link href="/experience">
             <b>Professional experience</b>
-            <span>TechnoNext · Data Crafters · SSL Wireless · ADN DigiNet</span>
+            <span>F7 Logic · TechnoNext · Data Crafters · SSL Wireless · ADN DigiNet</span>
           </Link>
           <Link href="/projects">
             <b>Projects</b>

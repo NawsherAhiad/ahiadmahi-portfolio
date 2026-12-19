@@ -32,7 +32,7 @@ export default function Page() {
           <div>
             <h3>Data &amp; Databases</h3>
             <p>
-              PostgreSQL, Oracle, MySQL, SQL Server, data modeling, data
+              SQL, PostgreSQL, Oracle, MySQL, SQL Server, data modeling, data
               warehouses, SQL optimization, Power BI, Power Query, Microsoft
               Fabric, Metabase, BIRT, Excel
             </p>
@@ -40,8 +40,8 @@ export default function Page() {
           <div>
             <h3>Software Engineering</h3>
             <p>
-              FastAPI, Flask, Django, REST APIs, API integration, Docker,
-              Postman, Git, data structures, object-oriented design
+              Next.js, FastAPI, Flask, Django, REST APIs, API integration, Docker,
+              Postman, Git, data structures, algorithms, object-oriented programming
             </p>
           </div>
           <div>

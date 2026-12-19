@@ -18,7 +18,7 @@ export default function Page() {
       <div className="page-body education-page">
         <div className="education-grid">
           <article className="education-main">
-            <div className="kicker">2018 – 2022 · Dhaka, Bangladesh</div>
+            <div className="kicker">Jan 2018 – Sep 2022 · Dhaka, Bangladesh</div>
             <h3>East West University</h3>
             <p className="degree">
               B.Sc. in Computer Science &amp; Engineering
@@ -37,7 +37,8 @@ export default function Page() {
                 <small>Thesis GPA</small>
               </div>
             </div>
-            <h4>Undergraduate thesis</h4>
+            <p>Degree conferred in March 2023.</p>
+            <h4>Undergraduate thesis · 2022</h4>
             <p>
               Neighborhood Distance Estimation for Tree-Based Hybrid Genetic
               Algorithm for Density-Based Data Clustering.
@@ -54,11 +55,15 @@ export default function Page() {
               &amp; Dean’s List
             </h3>
             <p>
-              Recognized by East West University for achieving a GPA of 3.94
+              Recognized by East West University for achieving a CGPA of 3.94/4.00
               across three consecutive semesters (Spring–Fall 2020).
             </p>
             <div className="award-line"></div>
-            <p className="muted">Academic excellence · East West University</p>
+            <h4>22nd Convocation · East West University</h4>
+            <p>
+              Ranked 24th among 334 Computer Science and Engineering graduates
+              (top 7.2%).
+            </p>
           </article>
         </div>
         <div className="small-edu">

@@ -78,14 +78,6 @@ export default function Page() {
               >
                 Academic CV (PDF)
               </a>
-              <a
-                className="btn secondary"
-                href="/assets/professional-cv.pdf"
-                target="_blank"
-                rel="noopener"
-              >
-                Professional CV (PDF)
-              </a>
             </div>
           </div>
         </div>
